@@ -1,0 +1,91 @@
+/* Self-hosted Inter Variable (Latin) — zero third-party requests */
+@font-face {
+  font-family: "Inter Variable";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../fonts/inter-latin-wght-normal.woff2") format("woff2-variations"),
+       url("../fonts/inter-latin-wght-normal.woff2") format("woff2");
+}
+
+:root {
+  /* Palette — Obsidian Precision (WCAG AA checked against surfaces) */
+  --bg: #090A0E;
+  --bg-subtle: #10131A;
+  --surface: #141821;
+  --surface-elevated: #171B24;
+  --surface-hover: #1D222E;
+
+  --text: #F4F5F8;
+  --text-secondary: #B1B8C7;
+  --text-muted: #8E97A8;       /* Adjusted from #707887 so muted text clears >= 5.5:1 on #171B24 */
+
+  --accent: #AAB9EF;
+  --accent-hover: #C2CEFA;
+  --accent-ink: #090A0E;
+  --accent-soft: rgba(170, 185, 239, 0.11);
+  --accent-line: rgba(170, 185, 239, 0.28);
+
+  --positive: #A9DBC0;
+  --positive-soft: rgba(169, 219, 192, 0.11);
+  --positive-line: rgba(169, 219, 192, 0.28);
+
+  --amber: #E5C07B;
+  --amber-soft: rgba(229, 192, 123, 0.11);
+
+  --border: #262C38;
+  --border-subtle: #1C212C;
+  --border-strong: #384152;
+
+  /* Typography */
+  --font-sans: "Inter Variable", "Segoe UI Variable", "Segoe UI", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-mono: "Cascadia Code", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Fluid Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: clamp(1.0625rem, 0.98rem + 0.32vw, 1.1875rem);
+  --text-xl: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  --text-2xl: clamp(1.65rem, 1.32rem + 1.4vw, 2.35rem);
+  --text-3xl: clamp(2.15rem, 1.65rem + 2.4vw, 3.65rem);
+
+  /* Layout & Spacing */
+  --container-max: 1240px;
+  --gutter: clamp(1.25rem, 3vw, 2rem);
+  --nav-height: 68px;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* Radii */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  /* Depth & Hairline Shadows */
+  --shadow-panel:
+    0 24px 64px rgba(0, 0, 0, 0.52),
+    0 1px 0 rgba(255, 255, 255, 0.04) inset;
+  --shadow-card:
+    0 12px 32px rgba(0, 0, 0, 0.28),
+    0 1px 0 rgba(255, 255, 255, 0.03) inset;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 150ms;
+  --dur-base: 240ms;
+  --dur-slow: 420ms;
+}
